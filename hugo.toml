@@ -1,0 +1,10 @@
+baseURL = "https://benasgri03.github.io/"
+languageCode = "lt-lt"
+title = "Benas Grigalius Hugo puslapis"
+theme = "PaperMod"
+
+[[menu.main]]
+identifier = "apie"
+name = "Apie mane"
+url = "/apie-mane/"
+weight = 10
